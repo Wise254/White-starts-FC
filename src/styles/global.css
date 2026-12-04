@@ -1,0 +1,142 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Oswald:wght@500;600;700&display=swap');
+
+/* ============================================================
+   THEME TOKENS
+   Dark is the default (no data-theme, or data-theme="dark").
+   Light is applied via <html data-theme="light">.
+   Every pre-existing variable is preserved with its original value.
+   ============================================================ */
+
+:root,
+:root[data-theme="dark"] {
+  /* Brand */
+  --royal-blue: #0A1F44;
+  --gold: #D4AF37;
+  --gold-hover: #F3C63F;
+
+  /* Base surfaces */
+  --bg-dark: #050B14;
+  --bg-light: #F4F7FB;
+  --cream: #FDFBF7;
+
+  /* Text */
+  --text-dark: #1A1A1A;
+  --text-light: #FFFFFF;
+  --text-muted: #6B7280;
+
+  /* Navbar (dark) */
+  --navbar-bg: rgba(10, 31, 68, 0.85);
+  --navbar-bg-scrolled: var(--gold);
+  --navbar-border: rgba(212, 175, 55, 0.2);
+  --navbar-border-scrolled: rgba(0, 0, 0, 0.08);
+  --navbar-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+  --navbar-ink: var(--text-light);          /* nav link color, unscrolled */
+  --navbar-ink-scrolled: var(--royal-blue); /* nav link color, scrolled  */
+  --navbar-active-bg: rgba(255, 255, 255, 0.10);
+  --navbar-active-bg-scrolled: rgba(10, 31, 68, 0.12);
+
+  /* Ambient / decorative */
+  --glow-blue: rgba(10, 31, 68, 0.5);
+  --glow-gold: rgba(212, 175, 55, 0.05);
+  --spotlight-gold: rgba(212, 175, 55, 0.15);
+
+  /* Footer */
+  --footer-bg: #111111;
+  --footer-fg: #FFFFFF;
+  --footer-muted: #9CA3AF;
+  --footer-border: #333333;
+
+  /* PulseBar */
+  --pulse-track: #e5e7eb;
+
+  /* Typography */
+  --font-heading: 'Oswald', sans-serif;
+  --font-body: 'Inter', sans-serif;
+}
+
+:root[data-theme="light"] {
+  /* Brand — unchanged, gold/royal-blue are brand colors */
+  --royal-blue: #0A1F44;
+  --gold: #D4AF37;
+  --gold-hover: #F3C63F;
+
+  /* Base surfaces — light mode uses the cream/off-white palette */
+  --bg-dark: #F4F7FB;      /* page background (kept the name; now = light surface) */
+  --bg-light: #FFFFFF;     /* elevated surface */
+  --cream: #FDFBF7;
+
+  /* Text */
+  --text-dark: #1A1A1A;
+  --text-light: #0A1F44;   /* primary text on light bg — royal blue */
+  --text-muted: #4B5563;   /* darker muted for AA contrast on white */
+
+  /* Navbar (light) */
+  --navbar-bg: rgba(253, 251, 247, 0.9);
+  --navbar-bg-scrolled: var(--royal-blue);
+  --navbar-border: rgba(10, 31, 68, 0.12);
+  --navbar-border-scrolled: rgba(0, 0, 0, 0.08);
+  --navbar-shadow: 0 8px 24px rgba(10, 31, 68, 0.15);
+  --navbar-ink: var(--royal-blue);
+  --navbar-ink-scrolled: var(--gold);
+  --navbar-active-bg: rgba(10, 31, 68, 0.08);
+  --navbar-active-bg-scrolled: rgba(212, 175, 55, 0.18);
+
+  /* Ambient / decorative — much subtler in light */
+  --glow-blue: rgba(10, 31, 68, 0.08);
+  --glow-gold: rgba(212, 175, 55, 0.10);
+  --spotlight-gold: rgba(212, 175, 55, 0.10);
+
+  /* Footer — light surfaces, royal-blue ink */
+  --footer-bg: var(--royal-blue);
+  --footer-fg: var(--cream);
+  --footer-muted: rgba(253, 251, 247, 0.7);
+  --footer-border: rgba(253, 251, 247, 0.2);
+
+  /* PulseBar */
+  --pulse-track: rgba(10, 31, 68, 0.15);
+}
+
+/* ============================================================
+   RESET + BASE
+   ============================================================ */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  min-height: 100%;
+  background-color: var(--bg-dark);
+  color: var(--text-light);
+  font-family: var(--font-body);
+  overflow-x: clip;
+  /* Smooth, intentional theme transition — never animate under reduced-motion */
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html, body { transition: none; }
+}
+
+/* Lenis Smooth Scroll */
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+.lenis.lenis-stopped { overflow: hidden; }
+
+/* Aggressive Sports Typography */
+h1, h2, h3, h4 {
+  font-family: var(--font-heading);
+  text-transform: uppercase;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+a { color: inherit; text-decoration: none; }
+button { font-family: inherit; cursor: pointer; }
+
+@keyframes ticker {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}

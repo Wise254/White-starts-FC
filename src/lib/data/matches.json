@@ -1,0 +1,47 @@
+[
+  {
+    "id": "m1",
+    "status": "ft",
+    "competition": "League",
+    "date": "2026-10-25T15:00:00Z",
+    "venue": "Home",
+    "homeTeam": "Our Club",
+    "awayTeam": "Rivals FC",
+    "homeScore": 3,
+    "awayScore": 1,
+    "scorers": ["Sterling 12'", "Sterling 45'", "Silva 78'"]
+  },
+  {
+    "id": "m2",
+    "status": "upcoming",
+    "competition": "League",
+    "date": "2026-11-15T17:30:00Z",
+    "venue": "Away",
+    "homeTeam": "City United",
+    "awayTeam": "Our Club",
+    "homeScore": null,
+    "awayScore": null
+  },
+  {
+    "id": "m3",
+    "status": "upcoming",
+    "competition": "League",
+    "date": "2026-11-22T15:00:00Z",
+    "venue": "Home",
+    "homeTeam": "Our Club",
+    "awayTeam": "Athletic Club",
+    "homeScore": null,
+    "awayScore": null
+  },
+  {
+    "id": "m4",
+    "status": "upcoming",
+    "competition": "Cup",
+    "date": "2026-11-29T19:45:00Z",
+    "venue": "Away",
+    "homeTeam": "Town FC",
+    "awayTeam": "Our Club",
+    "homeScore": null,
+    "awayScore": null
+  }
+]

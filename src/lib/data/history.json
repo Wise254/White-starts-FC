@@ -1,0 +1,32 @@
+[
+  {
+    "year": 1946,
+    "title": "Post-War Revival",
+    "description": "The club rebuilds after the war and returns to top-flight football.",
+    "type": "milestone"
+  },
+  {
+    "year": 1968,
+    "title": "Golden Boot Winner",
+    "description": "A club striker finishes the season as the league's top scorer.",
+    "type": "record"
+  },
+  {
+    "year": 1982,
+    "title": "New Main Stand",
+    "description": "The stadium's iconic main stand opens to 18,000 spectators.",
+    "type": "stadium"
+  },
+  {
+    "year": 1995,
+    "title": "First League Title",
+    "description": "A historic season culminating in our first-ever top-flight triumph.",
+    "type": "trophy"
+  },
+  {
+    "year": 2011,
+    "title": "Youth Breakthrough",
+    "description": "Three academy graduates anchor the first team's title push.",
+    "type": "milestone"
+  }
+]

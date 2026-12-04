@@ -1,0 +1,38 @@
+[
+  {
+    "id": "p1",
+    "name": "Marcus Sterling",
+    "number": 10,
+    "position": "FWD",
+    "nationality": "England",
+    "age": 24,
+    "height": "1.82m",
+    "image": "/images/players/player1.jpg",
+    "bio": "The star striker, known for his pace and clinical finishing.",
+    "stats": { "appearances": 34, "goals": 22, "assists": 8 }
+  },
+  {
+    "id": "p2",
+    "name": "Diego Silva",
+    "number": 8,
+    "position": "MID",
+    "nationality": "Brazil",
+    "age": 28,
+    "height": "1.75m",
+    "image": "/images/players/player2.jpg",
+    "bio": "The midfield engine. Dictates the tempo and never stops running.",
+    "stats": { "appearances": 38, "goals": 5, "assists": 14 }
+  },
+  {
+    "id": "p3",
+    "name": "Viktor Jensen",
+    "number": 4,
+    "position": "DEF",
+    "nationality": "Denmark",
+    "age": 30,
+    "height": "1.90m",
+    "image": "/images/players/player3.jpg",
+    "bio": "The captain. A wall at the back and a leader in the dressing room.",
+    "stats": { "appearances": 35, "goals": 2, "assists": 1, "cleanSheets": 15 }
+  }
+]

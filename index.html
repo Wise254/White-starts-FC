@@ -4,7 +4,30 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#050B14" />
     <title>football-club-app</title>
+
+    <!-- FOUC guard: apply stored theme before first paint. Keep this INLINE and
+         BEFORE any stylesheet link — moving it breaks the no-flash guarantee. -->
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem("blue-eagles-theme");
+          var mode = stored === "dark" || stored === "light" || stored === "system"
+            ? stored
+            : "system";
+          var resolved = mode === "system"
+            ? (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light")
+            : mode;
+          document.documentElement.dataset.theme = resolved;
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) meta.content = resolved === "dark" ? "#050B14" : "#F4F7FB";
+        } catch (e) {
+          // localStorage unavailable (private mode, etc.) — fall back to dark.
+          document.documentElement.dataset.theme = "dark";
+        }
+      })();
+    </script>
   </head>
   <body>
     <div id="root"></div>

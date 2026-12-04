@@ -1,0 +1,42 @@
+[
+  {
+    "id": "n1",
+    "title": "Sterling Scores Stunner in Derby Win",
+    "excerpt": "A brace from Marcus Sterling secured all three points in a thrilling 3-1 victory.",
+    "content": "The atmosphere was electric as our club dominated the second half...",
+    "category": "Match Report",
+    "author": "Club Media",
+    "date": "2026-10-26T10:00:00Z",
+    "image": "https://images.unsplash.com/photo-1574629810360-7efbb276ad06?auto=format&fit=crop&q=80&w=800"
+  },
+  {
+    "id": "n2",
+    "title": "Academy Star Signs First Professional Contract",
+    "excerpt": "18-year-old midfielder Leo Davies commits his future to the club until 2030.",
+    "content": "We are delighted to announce that Academy graduate Leo Davies has signed his first professional contract...",
+    "category": "Academy",
+    "author": "Academy Desk",
+    "date": "2026-10-27T14:30:00Z",
+    "image": "https://images.unsplash.com/photo-1518609878373-06d740f60d8b?auto=format&fit=crop&q=80&w=800"
+  },
+  {
+    "id": "n3",
+    "title": "New 2026/27 Third Kit Revealed",
+    "excerpt": "A bold new look inspired by the club's historic 1990s era.",
+    "content": "Introducing the new Third Kit. Combining Royal Blue with striking Gold accents...",
+    "category": "Club",
+    "author": "Kit Team",
+    "date": "2026-10-28T09:00:00Z",
+    "image": "https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&q=80&w=800"
+  },
+  {
+    "id": "n4",
+    "title": "Manager Previews Crucial Away Trip",
+    "excerpt": "'We know it will be a tough atmosphere, but we are ready for the challenge.'",
+    "content": "The boss spoke to the media ahead of this weekend's trip to City United...",
+    "category": "Club",
+    "author": "Press Office",
+    "date": "2026-10-29T16:00:00Z",
+    "image": "https://images.unsplash.com/photo-1508098682722-e99c43a406b2?auto=format&fit=crop&q=80&w=800"
+  }
+]

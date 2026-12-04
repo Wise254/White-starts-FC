@@ -1,0 +1,5 @@
+[
+    { "position": 1, "team": "City United", "played": 12, "won": 9, "drawn": 2, "lost": 1, "gf": 28, "ga": 10, "gd": 18, "points": 29, "form": ["W", "W", "D", "W", "W"] },
+    { "position": 2, "team": "Our Club", "played": 12, "won": 8, "drawn": 3, "lost": 1, "gf": 24, "ga": 12, "gd": 12, "points": 27, "form": ["W", "W", "W", "D", "L"] },
+    { "position": 3, "team": "Rivals FC", "played": 12, "won": 7, "drawn": 2, "lost": 3, "gf": 20, "ga": 15, "gd": 5, "points": 23, "form": ["L", "W", "W", "L", "W"] }
+  ]
