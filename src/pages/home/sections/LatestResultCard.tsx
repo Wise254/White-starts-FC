@@ -1,14 +1,23 @@
 // src/pages/home/sections/LatestResultCard.tsx
-import React, { useRef } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import { motion, useMotionValue, useSpring, useTransform } from "motion/react";
 import { Odometer } from "../../../components/primitives/Odometer";
 import { getLatestMatch } from "../../../lib/data";
+import type { Match } from "../../../lib/data/types";
 import { useMotionPreference } from "../../../app/providers/SmoothScrollProvider";
 
 export const LatestResultCard: React.FC = () => {
-  const match = getLatestMatch();
+  const [match, setMatch] = useState<Match | undefined>(undefined);
   const { reducedMotion } = useMotionPreference();
-  
+
+  useEffect(() => {
+    let cancelled = false;
+    getLatestMatch()
+      .then((data) => { if (!cancelled) setMatch(data); })
+      .catch((err) => console.error("LatestResultCard:", err));
+    return () => { cancelled = true; };
+  }, []);
+
   // 3D Tilt Logic
   const ref = useRef<HTMLDivElement>(null);
   const x = useMotionValue(0);
@@ -27,10 +36,10 @@ export const LatestResultCard: React.FC = () => {
     const height = rect.height;
     const mouseX = e.clientX - rect.left;
     const mouseY = e.clientY - rect.top;
-    
+
     const xPct = mouseX / width - 0.5;
     const yPct = mouseY / height - 0.5;
-    
+
     x.set(xPct);
     y.set(yPct);
   };
@@ -66,12 +75,12 @@ export const LatestResultCard: React.FC = () => {
         <h3 style={{ fontSize: "0.875rem", fontWeight: 700, color: "#6b7280", letterSpacing: "0.1em", textTransform: "uppercase", marginBottom: "1.5rem" }}>
           Latest Result • {match.competition}
         </h3>
-        
+
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
           <div style={{ flex: 1, textAlign: "right", paddingRight: "1rem" }}>
             <h2 style={{ fontSize: "1.5rem", fontWeight: 800 }}>{match.homeTeam}</h2>
           </div>
-          
+
           <div style={{ display: "flex", alignItems: "center", gap: "1rem", background: "#111827", padding: "1rem 2rem", borderRadius: "1rem", color: "white" }}>
             <span style={{ fontSize: "3rem", fontWeight: 900 }}>
               <Odometer value={match.homeScore || 0} digits={2} />
@@ -81,7 +90,7 @@ export const LatestResultCard: React.FC = () => {
               <Odometer value={match.awayScore || 0} digits={2} />
             </span>
           </div>
-          
+
           <div style={{ flex: 1, textAlign: "left", paddingLeft: "1rem" }}>
             <h2 style={{ fontSize: "1.5rem", fontWeight: 800 }}>{match.awayTeam}</h2>
           </div>
